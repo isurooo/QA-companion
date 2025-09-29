@@ -1,0 +1,58 @@
+# Flutter
+frontend/build/
+frontend/.dart_tool/
+frontend/.packages
+frontend/.pub-cache/
+frontend/.pub/
+frontend/ios/Flutter/flutter_assets/
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/ServiceDefinitions.json
+frontend/ios/Runner/GeneratedPluginRegistrant.*
+frontend/android/app/debug
+frontend/android/app/profile
+frontend/android/app/release
+
+# Backend Node.js
+backend/node_modules/
+backend/.env
+backend/logs/
+backend/*.log
+backend/dist/
+backend/build/
+
+# Database
+database/*.db
+database/*.sqlite
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Secrets
+*.key
+*.pem
+*.p12
+config/secrets/
+.env
+.env.local
+.env.production
+
+# Firebase
+firebase-debug.log
+.firebase/
+
+# Deployment
+deployment/releases/
+deployment/temp/
